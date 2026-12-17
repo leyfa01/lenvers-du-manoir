@@ -1,0 +1,13 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+
+
+Content/Fab/
+Content/StylizedKitchen/
+Content/Personnages/
+Content/Megascans/
