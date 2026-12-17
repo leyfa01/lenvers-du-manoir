@@ -1,2 +1,1 @@
-# lenvers-du-manoir
-Jeu narratif en Unreal Engine 5, inspiré de Coraline.
+# L'Envers du Manoir — jeu d'exploration narratif (Unreal Engine 5)
