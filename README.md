@@ -28,7 +28,7 @@ In the real world, the house is cold and the parents are distant. On the other s
 - An enemy AI that chases the player
 - Menus with saved settings
  
-*Non-commercial fan project. Coraline © Neil Gaiman & Laika. 3D assets from Fab.*
+*Non-commercial fan project. Coraline © Neil Gaiman & Laika. Character models by [rypie109](https://sketchfab.com/rypie109) (CC BY 4.0). Other 3D assets from [Fab](https://www.fab.com/).*
  
 </details>
  
@@ -54,7 +54,8 @@ Dans le monde réel, la maison est froide et les parents sont distants. De l'aut
 - Une IA ennemie qui poursuit le joueur
 - Des menus avec des options sauvegardées
  
-*Projet de fan non commercial. Coraline © Neil Gaiman et Laika. Assets 3D de Fab.*
+*Projet de fan non commercial. Coraline © Neil Gaiman et Laika. Modèles des personnages par [rypie109](https://sketchfab.com/rypie109) (CC BY 4.0). Autres assets 3D de [Fab](https://www.fab.com/).*
  
 </details>
+ 
  
