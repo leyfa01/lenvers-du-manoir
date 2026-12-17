@@ -11,3 +11,5 @@ Content/Fab/
 Content/StylizedKitchen/
 Content/Personnages/
 Content/Megascans/
+*.dv-conflict.uasset
+*_recovered.uasset
